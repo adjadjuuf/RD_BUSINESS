@@ -1,0 +1,35 @@
+:root {
+  --color-bg: #fbf0ee;
+  --color-surface: #ffffff;
+  --color-text: #2f4f45;
+  --color-muted: #6b6460;
+  --color-accent: #2f4f45;
+  --color-accent-2: #a94f68;
+  --color-gold: #d9b25f;
+  --color-powder: #e8b4b8;
+  --gradient-brand: linear-gradient(135deg, #f6d9d9, #e8b4b8 55%, #f3cfc4);
+
+  --font-title: Didot, "Bodoni 72", "Playfair Display", Georgia, serif;
+  --font-body: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+
+  --radius-card: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 0.5rem 1.5rem rgb(49 24 74 / 0.1);
+  --shadow-hover: 0 1.5rem 3rem rgb(169 79 104 / 0.35);
+  --duration: 350ms;
+  --zoom-scale: 1.12;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
+button { font: inherit; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+html { scroll-behavior: smooth; }
